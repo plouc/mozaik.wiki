@@ -5,8 +5,10 @@ Mozaïk can be configured through a simple js confi file `config.js` located at 
 ```javascript
 module.exports = {
   dashboards: [
-    columns: 3,
-    rows:    2
+    {
+      columns: 3,
+      rows:    2
+    }
   ]
 };
 ```
@@ -14,3 +16,27 @@ module.exports = {
 ## Grid system
 
 Mozaïk provide a simple way to define dashboard layout
+
+
+To configure a layout like this:
+
+```
+      columns: 3
+ +——————+——————+——————+
+ |      |      |      |
+ |      |      |      |
+ +——————+——————+——————+  rows: 2
+ |      |      |      |
+ |      |      |      |
+ +——————+——————+——————+
+
+```
+
+```javascript`
+  dashboards: [
+    {
+      columns: 3,
+      rows:    2
+    }
+  ]
+``
