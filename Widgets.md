@@ -4,7 +4,8 @@
 
 ### Jenkins job builds histogram
 
-(https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/jenkins.job_builds_histogram.png)
+![jenkins job builds histogram screenshot](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/jenkins.job_builds_histogram.png)
+
 Show jenkins job builds histogram
 
 ```javascript
