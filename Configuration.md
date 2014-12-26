@@ -23,14 +23,16 @@ To configure a layout like this:
 ```
       columns: 3
  +——————+——————+——————+
- |      |      |      |
- |      |      |      |
+ |             |      |
+ |             |      |
  +——————+——————+——————+  rows: 2
- |      |      |      |
- |      |      |      |
+ |      |             |
+ |      |             |
  +——————+——————+——————+
 
 ```
+
+Define layout columns/rows:
 
 ```javascript`
   dashboards: [
