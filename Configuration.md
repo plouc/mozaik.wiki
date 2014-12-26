@@ -4,7 +4,9 @@ Mozaïk can be configured through a simple js confi file `config.js` located at 
 
 ```javascript
 module.exports = {
-    dashboards: [
-    ]
+  dashboards: [
+    columns: 3,
+    rows:    2
+  ]
 };
 ```
