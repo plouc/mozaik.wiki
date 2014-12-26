@@ -1,3 +1,10 @@
 # Configuration
 
 Mozaïk can be configured through a simple js confi file `config.js` located at the root folder
+
+```javascript
+module.exports = {
+    dashboards: [
+    ]
+};
+```
