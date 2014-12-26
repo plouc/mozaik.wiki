@@ -21,7 +21,7 @@ Mozaïk provide a simple way to define dashboard layout
 To configure a layout like this:
 
 ```
-                columns: 3
+                         columns: 3
  +——————————————————+——————————————————+——————————————————+
  |                  |                                     |
  | A -> x: 0  y: 0  |        B -> x: 1  y: 0              |
