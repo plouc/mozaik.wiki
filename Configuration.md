@@ -10,3 +10,7 @@ module.exports = {
   ]
 };
 ```
+
+## Grid system
+
+Mozaïk provide a simple way to define dashboard layout
