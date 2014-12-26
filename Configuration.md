@@ -38,7 +38,7 @@ To configure a layout like this:
 
 ```
 
-Define layout columns/rows:
+You should have the following config:
 
 ```javascript`
   dashboards: [
