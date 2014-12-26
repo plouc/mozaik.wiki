@@ -1,4 +1,5 @@
 Welcome to the mozaik wiki!
 
 * [Installation](https://github.com/plouc/mozaik/wiki/installation)
+* [Configuration](https://github.com/plouc/mozaik/wiki/configuration)
 * [Widgets](https://github.com/plouc/mozaik/wiki/widgets)
