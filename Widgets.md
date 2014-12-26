@@ -14,10 +14,8 @@ Show jenkins job builds histogram
       //…
       widgets: [
         {
-          type: 'jenkins.job_build_histogram',
-          job:  'my-job',
-          columns: 1, rows: 1,
-          x: 2, y: 1
+          type: 'jenkins.job_build_histogram', job: 'my-job',
+          columns: 1, rows: 1, x: 2, y: 1
         },
       ]
     }
