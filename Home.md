@@ -1,3 +1,4 @@
 Welcome to the mozaik wiki!
 
-[Widgets](https://github.com/plouc/mozaik/wiki/Widgets)
+* [Getting started](https://github.com/plouc/mozaik/wiki/getting-started)
+* [Widgets](https://github.com/plouc/mozaik/wiki/widgets)
