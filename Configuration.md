@@ -40,7 +40,7 @@ To configure a layout like this:
 
 You should have the following config:
 
-```javascript`
+```javascript
   dashboards: [
     {
       columns: 3,
