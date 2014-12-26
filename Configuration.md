@@ -22,19 +22,19 @@ To configure a layout like this:
 
 ```
                 columns: 3
- +——————————————+——————————————+——————————————+
- |              |                             |
- |  x: 0  y: 0  |         x: 1  y: 0          |
- |  columns: 1  |         columns: 2          |
- |  rows:    1  |         rows:    1          |
- |              |                             |
- +——————————————+——————————————+——————————————+ rows: 2
- |                             |              |
- |         x: 0  y: 1          |  x: 2  y: 1  |
- |         columns: 2          |  columns: 1  |
- |         rows:    1          |  rows:    1  |
- |                             |              |
- +——————————————+——————————————+——————————————+
+ +——————————————————+——————————————————+——————————————————+
+ |                  |                                     |
+ | A -> x: 0  y: 0  |        B -> x: 1  y: 0              |
+ |      columns: 1  |             columns: 2              |
+ |      rows:    1  |             rows:    1              |
+ |                  |                                     |
+ +——————————————————+——————————————————+——————————————————+  rows: 2
+ |                                     |                  |
+ |        C -> x: 0  y: 1              | D -> x: 2  y: 1  |
+ |             columns: 2              |      columns: 1  |
+ |             rows:    1              |      rows:    1  |
+ |                                     |                  |
+ +——————————————————+——————————————————+——————————————————+
 
 ```
 
@@ -44,7 +44,25 @@ Define layout columns/rows:
   dashboards: [
     {
       columns: 3,
-      rows:    2
+      rows:    2,
+      widgets: [
+          {
+              type: 'jenkins.jobs',
+              columns: 2, rows: 1,
+              x: 0, y: 0
+          },
+          {
+              type: 'jenkins.job_builds',
+              job: 'infra-test-unit',
+              columns: 2, rows: 1,
+              x: 0, y: 1
+          },
+          {
+              type: 'aws.stacks',
+              columns: 1, rows: 2,
+              x: 2, y: 0
+          }
+      ]
     }
   ]
 ``
