@@ -10,18 +10,20 @@ Show jenkins job builds histogram
 
 ![jenkins job builds histogram screenshot](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/jenkins.job_builds_histogram.png)
 
+#### parameters
+
+key     | description
+--------|-------------------------
+**job** | jenkins job identifier
+
+#### usage
+
 ```javascript
   {
     type: 'jenkins.job_build_histogram', job: 'my-job',
     columns: 1, rows: 1, x: 0, y: 0
   }
 ```
-
-#### parameters
-
-key     | description
---------|-------------------------
-**job** | jenkins job identifier
 
 
 
@@ -31,6 +33,14 @@ key     | description
 
 Show github user badge
 
+#### parameters
+
+key       | description
+----------|-------------------------
+**plouc** | github user identifier
+
+#### usage
+
 ```javascript
   {
     type: 'github.user_badge', user: 'plouc',
@@ -38,14 +48,10 @@ Show github user badge
   }
 ```
 
-#### parameters
-
-key       | description
-----------|-------------------------
-**plouc** | github user identifier
-
 
 
 ## Travis
+
+
 
 ## AWS
