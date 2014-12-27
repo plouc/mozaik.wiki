@@ -1,5 +1,10 @@
 # Widgets
 
+* [Jenkins](https://github.com/plouc/mozaik/wiki/widgets#jenkins)
+* [Github](https://github.com/plouc/mozaik/wiki/widgets#github)
+* [Travis]https://github.com/plouc/mozaik/wiki/widgets#travis
+* [AWS]https://github.com/plouc/mozaik/wiki/widgets#aws
+
 
 
 ## Jenkins
