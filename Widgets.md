@@ -6,7 +6,7 @@
 
 ### Jenkins job builds histogram
 
-> Show jenkins job builds histogram
+> Show jenkins job builds histogram.
 
 ![jenkins job builds histogram screenshot](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/jenkins.job_builds_histogram.png)
 
@@ -19,10 +19,10 @@ key     | description
 #### usage
 
 ```javascript
-  {
-    type: 'jenkins.job_build_histogram', job: 'my-job',
-    columns: 1, rows: 1, x: 0, y: 0
-  }
+{
+  type: 'jenkins.job_build_histogram', job: 'my-job',
+  columns: 1, rows: 1, x: 0, y: 0
+}
 ```
 
 
@@ -31,7 +31,7 @@ key     | description
 
 ### User badge
 
-> Show github user badge
+> Show github user badge.
 
 #### parameters
 
@@ -42,10 +42,10 @@ key       | description
 #### usage
 
 ```javascript
-  {
-    type: 'github.user_badge', user: 'plouc',
-    columns: 1, rows: 1, x: 0, y: 0
-  }
+{
+  type: 'github.user_badge', user: 'plouc',
+  columns: 1, rows: 1, x: 0, y: 0
+}
 ```
 
 
