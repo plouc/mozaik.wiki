@@ -1,5 +1,7 @@
 # Widgets
 
+
+
 ## Jenkins
 
 ### Jenkins job builds histogram
@@ -15,21 +17,48 @@ Show jenkins job builds histogram
       widgets: [
         {
           type: 'jenkins.job_build_histogram', job: 'my-job',
-          columns: 1, rows: 1, x: 2, y: 1
+          columns: 1, rows: 1, x: 0, y: 0
         },
       ]
     }
   ]
-
 ```
 
-parameters
+#### parameters
 
 key     | description
 --------|-------------------------
 **job** | jenkins job identifier
 
+
+
 ## Github
+
+### User badge
+
+Show github user badge
+
+```javascript
+  dashboards: [
+    {
+      //…
+      widgets: [
+        {
+          type: 'github.user_badge', user: 'plouc',
+          columns: 1, rows: 1, x: 0, y: 0
+        },
+      ]
+    }
+  ]
+```
+
+#### parameters
+
+key       | description
+----------|-------------------------
+**plouc** | github user identifier
+
+
 
 ## Travis
 
