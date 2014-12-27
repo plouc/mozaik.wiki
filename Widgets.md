@@ -6,7 +6,7 @@
 
 ### Jenkins job builds histogram
 
-Show jenkins job builds histogram
+> Show jenkins job builds histogram
 
 ![jenkins job builds histogram screenshot](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/jenkins.job_builds_histogram.png)
 
@@ -31,7 +31,7 @@ key     | description
 
 ### User badge
 
-Show github user badge
+> Show github user badge
 
 #### parameters
 
