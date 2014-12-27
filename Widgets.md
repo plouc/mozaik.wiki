@@ -12,9 +12,9 @@
 
 #### parameters
 
-key     | description
---------|-------------------------
-**job** | jenkins job identifier
+key   | description
+------|--------------------------
+`job` | *jenkins job identifier*
 
 #### usage
 
@@ -35,9 +35,9 @@ key     | description
 
 #### parameters
 
-key       | description
-----------|-------------------------
-**plouc** | github user identifier
+key     | description
+--------|--------------------------
+`plouc` | *github user identifier*
 
 #### usage
 
