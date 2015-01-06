@@ -1,17 +1,7 @@
 # Configuration
 
-Mozaïk can be configured through a simple js confi file `config.js` located at the root folder
-
-```javascript
-module.exports = {
-  dashboards: [
-    {
-      columns: 3,
-      rows:    2
-    }
-  ]
-};
-```
+Mozaïk can be configured through a simple js config file `config.js` located at the root folder.
+You should start from the default config file and customize it to fit your needs.
 
 ## Grid system
 
@@ -46,27 +36,27 @@ You should have the following config:
       columns: 3,
       rows:    2,
       widgets: [
-          {   // A
-              type: 'whatever',
-              columns: 1, rows: 1,
-              x: 0, y: 0
-          },
-          {   // B
-              type: 'whatever',
-              columns: 2, rows: 1,
-              x: 1, y: 0
-          },
-          {  // C
-              type: 'whatever',
-              columns: 2, rows: 1,
-              x: 0, y: 1
-          },
-          {   // D
-              type: 'whatever',
-              columns: 1, rows: 1,
-              x: 2, y: 1
-          }
+        { // A
+          type: 'whatever',
+          columns: 1, rows: 1,
+          x: 0, y: 0
+        },
+        { // B
+          type: 'whatever',
+          columns: 2, rows: 1,
+          x: 1, y: 0
+        },
+        { // C
+          type: 'whatever',
+          columns: 2, rows: 1,
+          x: 0, y: 1
+        },
+        { // D
+          type: 'whatever',
+          columns: 1, rows: 1,
+          x: 2, y: 1
+        }
       ]
     }
   ]
-``
+```
