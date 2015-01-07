@@ -83,6 +83,26 @@ key   | description
 }
 ```
 
+### Jenkins — job status
+
+> Display job current build status.
+
+#### parameters
+
+key   | description
+------|--------------------------
+`job` | *jenkins job identifier*
+
+#### usage
+
+```javascript
+{
+  type: 'jenkins.job_statis', job: 'my-job',
+  columns: 1, rows: 1, x: 0, y: 0
+}
+```
+
+
 
 
 ## Github
