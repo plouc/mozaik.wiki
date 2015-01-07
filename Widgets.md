@@ -97,7 +97,7 @@ key   | description
 
 ```javascript
 {
-  type: 'jenkins.job_statis', job: 'my-job',
+  type: 'jenkins.job_status', job: 'my-job',
   columns: 1, rows: 1, x: 0, y: 0
 }
 ```
