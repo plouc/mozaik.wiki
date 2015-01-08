@@ -1,16 +1,16 @@
-# Github — User badge
+## Github — User badge
 
 > Show github user badge.
 
 ![github user badge](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/github.user_badge.png)
 
-## parameters
+### parameters
 
 key    | description
 -------|--------------------------
 `user` | *github user identifier*
 
-## usage
+### usage
 
 ```javascript
 {
@@ -20,19 +20,19 @@ key    | description
 ```
 
 
-# Github — Repository Contributors Stats
+## Github — Repository Contributors Stats
 
 > Show github contributors stats.
 
 ![github repotory contributors stats](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/github.repository_contributors_stats.png)
 
-## parameters
+### parameters
 
 key          | description
 -------------|--------------------------
 `repository` | *github repository*
 
-## usage
+### usage
 
 ```javascript
 {
