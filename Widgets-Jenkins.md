@@ -31,6 +31,29 @@ key             | description
 
 
 
+## Jenkins Job Builds
+
+![jenkins job builds](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/jenkins.job_builds.png)
+
+> Show jenkins job builds.
+
+### parameters
+
+key   | description
+------|--------------------------
+`job` | *jenkins job identifier*
+
+### usage
+
+```javascript
+{
+  type: 'jenkins.job_builds, job: 'my-job',
+  columns: 1, rows: 1, x: 0, y: 0
+}
+```
+
+
+
 ## Jenkins Job Builds Histogram
 
 ![jenkins job builds histogram](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/jenkins.job_builds_histogram.png)
