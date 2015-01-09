@@ -1,1 +1,1 @@
-- (Widgets)[https://github.com/plouc/mozaik/wiki/widgets]
+- [Widgets](https://github.com/plouc/mozaik/wiki/widgets)
