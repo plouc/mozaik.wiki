@@ -1,8 +1,6 @@
-# Jenkins Widgets
-
-
-
 ## Jenkins Client Configuration
+
+In order to use the Mozaïk jenkins widgets, you must configure its **client**.
 
 ### parameters
 

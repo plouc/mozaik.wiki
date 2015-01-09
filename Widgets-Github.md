@@ -1,7 +1,3 @@
-# Github Widgets
-
-
-
 ## Github User badge
 
 > Show github user badge.

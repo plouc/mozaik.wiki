@@ -1,7 +1,3 @@
-# Travis Widgets
-
-
-
 ## Travis Repository
 
 ![travis repository](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/travis.repository.png)
