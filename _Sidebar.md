@@ -1,2 +1,5 @@
+- [Installation](https://github.com/plouc/mozaik/wiki/Installation)
+- [Configuration](https://github.com/plouc/mozaik/wiki/Configuration)
 - [Widgets](https://github.com/plouc/mozaik/wiki/Widgets)   
     - [Jenkins Widgets](https://github.com/plouc/mozaik/wiki/Jenkins-Widgets)
+- [Extend](https://github.com/plouc/mozaik/wiki/Extend)
