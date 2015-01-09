@@ -1,4 +1,8 @@
-## Github — User badge
+# Github Widgets
+
+
+
+## Github User badge
 
 > Show github user badge.
 
@@ -20,7 +24,8 @@ key    | description
 ```
 
 
-## Github — Repository Contributors Stats
+
+## Github Repository Contributors Stats
 
 > Show github contributors stats.
 

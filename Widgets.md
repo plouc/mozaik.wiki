@@ -1,9 +1,9 @@
 # Widgets
 
-* [Jenkins](https://github.com/plouc/mozaik/wiki/widgets#jenkins)
+* [Jenkins](https://github.com/plouc/mozaik/wiki/widgets-jenkins)
 * [Time](https://github.com/plouc/mozaik/wiki/widgets#time)
-* [Github](https://github.com/plouc/mozaik/wiki/widgets#github)
-* [Travis](https://github.com/plouc/mozaik/wiki/widgets#travis)
+* [Github](https://github.com/plouc/mozaik/wiki/widgets-github)
+* [Travis](https://github.com/plouc/mozaik/wiki/widgets-travis)
 * [AWS](https://github.com/plouc/mozaik/wiki/widgets#aws)
 * [Sensu](https://github.com/plouc/mozaik/wiki/widgets#sensu)
 

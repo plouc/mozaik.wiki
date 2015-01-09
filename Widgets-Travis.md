@@ -1,4 +1,8 @@
-## Travis — Repository
+# Travis Widgets
+
+
+
+## Travis Repository
 
 ![travis repository](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/travis.repository.png)
 
@@ -23,7 +27,7 @@ key          | description
 
 
 
-## Travis — Build history
+## Travis Build history
 
 ![travis build history](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/travis.build_history.png)
 
@@ -48,7 +52,7 @@ key          | description
 
 
 
-## Travis — Build histogram
+## Travis Build histogram
 
 ![travis build histogram](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/travis.build_histogram.png)
 
