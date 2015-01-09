@@ -2,7 +2,7 @@
 
 
 
-## Jenkins — client
+## Jenkins Client Configuration
 
 ### parameters
 
@@ -31,11 +31,11 @@ key             | description
 
 
 
-## Jenkins — job builds histogram
-
-> Show jenkins job builds histogram.
+## Jenkins Job Builds Histogram
 
 ![jenkins job builds histogram](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/jenkins.job_builds_histogram.png)
+
+> Show jenkins job builds histogram.
 
 ### parameters
 
@@ -54,7 +54,9 @@ key   | description
 
 
 
-## Jenkins — job status
+## Jenkins Job Status
+
+![jenkins job status](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/jenkins.job_status.png)
 
 > Display job current build status.
 
