@@ -3,3 +3,4 @@
 - [Widgets](https://github.com/plouc/mozaik/wiki/Widgets)   
     - [Jenkins Widgets](https://github.com/plouc/mozaik/wiki/Jenkins-Widgets)
 - [Extend](https://github.com/plouc/mozaik/wiki/Extend)
+- [Testing](https://github.com/plouc/mozaik/wiki/Testing)
