@@ -1,1 +1,1 @@
-menu
+- (Widgets)[https://github.com/plouc/mozaik/wiki/widgets]
