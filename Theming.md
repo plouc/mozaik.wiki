@@ -1,1 +1,1 @@
-Default themes are built upon the same *core* css with a bunch of tweakable variables
+Default themes are built upon the same *core* css with a bunch of [tweakable variables](https://github.com/plouc/mozaik/blob/master/src/core/styl/__vars.styl).
