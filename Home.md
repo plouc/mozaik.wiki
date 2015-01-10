@@ -1,4 +1,4 @@
-Welcome to the mozaik wiki!
+![Mozaïk](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/mozaik-logo.png)
 
 Mozaïk is a tool based on nodejs / react / d3 / stylus to easily craft beautiful dashboards.
 It ships with several useful [widgets](https://github.com/plouc/mozaik/wiki/widgets) (for now, focused on CI and monitoring) such as Jenkins, Travis, Sensu…
