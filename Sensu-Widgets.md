@@ -1,14 +1,12 @@
-## Sensu
-
-### Sensu — Events
+## Sensu — Events
 
 > Display sensu current events.
 
-#### parameters
+### parameters
 
 *This widget has no parameter*
 
-#### usage
+### usage
 
 ```javascript
 {
