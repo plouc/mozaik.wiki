@@ -1,5 +1,6 @@
 - [Installation](https://github.com/plouc/mozaik/wiki/Installation)
 - [Configuration](https://github.com/plouc/mozaik/wiki/Configuration)
+    - [Themes](https://github.com/plouc/mozaik/wiki/Themes)
 - [Widgets](https://github.com/plouc/mozaik/wiki/Widgets)
     - [Github Widgets](https://github.com/plouc/mozaik/wiki/Github-Widgets)
     - [Jenkins Widgets](https://github.com/plouc/mozaik/wiki/Jenkins-Widgets)
