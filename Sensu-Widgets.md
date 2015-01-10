@@ -1,4 +1,4 @@
-## Sensu — Events
+## Sensu Events
 
 > Display sensu current events.
 
