@@ -1,4 +1,4 @@
-# Widgets
+## Available widgets by Service
 
 * [Jenkins](https://github.com/plouc/mozaik/wiki/jenkins-widgets)
 * [Time](https://github.com/plouc/mozaik/wiki/widgets#time)
