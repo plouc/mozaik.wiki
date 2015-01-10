@@ -1,3 +1,4 @@
+- [Home](https://github.com/plouc/mozaik/wiki)
 - [Installation](https://github.com/plouc/mozaik/wiki/Installation)
 - [Configuration](https://github.com/plouc/mozaik/wiki/Configuration)
     - [Grid System](https://github.com/plouc/mozaik/wiki/Grid-System)
