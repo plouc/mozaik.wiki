@@ -3,6 +3,7 @@
 - [Widgets](https://github.com/plouc/mozaik/wiki/Widgets)
     - [Github Widgets](https://github.com/plouc/mozaik/wiki/Github-Widgets)
     - [Jenkins Widgets](https://github.com/plouc/mozaik/wiki/Jenkins-Widgets)
+    - [Sensu Widgets](https://github.com/plouc/mozaik/wiki/Sensu-Widgets)
     - [Travis Widgets](https://github.com/plouc/mozaik/wiki/Travis-Widgets)
 - [Extend](https://github.com/plouc/mozaik/wiki/Extend)
 - [Testing](https://github.com/plouc/mozaik/wiki/Testing)
