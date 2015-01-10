@@ -1,0 +1,1 @@
+Default themes are built upon the same *core* css with a bunch of tweakable variables
