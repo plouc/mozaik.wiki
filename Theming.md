@@ -1,3 +1,3 @@
 Default themes are built upon the same *core* css with a bunch of [tweakable variables](https://github.com/plouc/mozaik/blob/master/src/core/styl/__vars.styl).
-If you want to craft your own theme, a good starting point should be to copy one of the [existing themes](https://github.com/plouc/mozaik/tree/master/src/core/styl/themes) and to play with its settings.
+If you want to craft your own theme, a good starting point should be to copy one of the [existing themes](https://github.com/plouc/mozaik/tree/master/src/themes) and to play with its settings.
 Note that themes added in this directory are dynamically loaded by stylus according to the `theme` [config](https://github.com/plouc/mozaik/wiki/Themes).
