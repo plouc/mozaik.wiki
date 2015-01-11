@@ -1,11 +1,11 @@
 ## Available widgets by Service
 
-* [Jenkins](https://github.com/plouc/mozaik/wiki/jenkins-widgets)
-* [Time](https://github.com/plouc/mozaik/wiki/widgets#time)
+* [AWS](https://github.com/plouc/mozaik/wiki/AWS-Widgets)
 * [Github](https://github.com/plouc/mozaik/wiki/github-widgets)
-* [Travis](https://github.com/plouc/mozaik/wiki/travis-widgets)
-* [AWS](https://github.com/plouc/mozaik/wiki/widgets/aws-widgets)
+* [Jenkins](https://github.com/plouc/mozaik/wiki/jenkins-widgets)
 * [Sensu](https://github.com/plouc/mozaik/wiki/sensu-widgets)
+* [Time](https://github.com/plouc/mozaik/wiki/widgets#time)
+* [Travis](https://github.com/plouc/mozaik/wiki/travis-widgets)
 
 
 

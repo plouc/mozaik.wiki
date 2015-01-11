@@ -4,6 +4,7 @@
     - [Grid System](https://github.com/plouc/mozaik/wiki/Grid-System)
     - [Themes](https://github.com/plouc/mozaik/wiki/Themes)
 - [Widgets](https://github.com/plouc/mozaik/wiki/Widgets)
+    - [AWS Widgets](https://github.com/plouc/mozaik/wiki/AWS-Widgets)
     - [Github Widgets](https://github.com/plouc/mozaik/wiki/Github-Widgets)
     - [Jenkins Widgets](https://github.com/plouc/mozaik/wiki/Jenkins-Widgets)
     - [Sensu Widgets](https://github.com/plouc/mozaik/wiki/Sensu-Widgets)
