@@ -30,9 +30,9 @@ You can easily add your own widgets to mozaïk.
 Note that you do not have to manually import your extension to make it available:
 
 * the `collect:js` gulp task imports the **react components** defined in `my-extension/components/register.js`
-  in `src/collectedComponents`.
-* the `collect:styk` gulp task will take care of your **custom styles**, all you have to do is provide an `index.styl`
-  which wil be automatically imported in `src/collected.styl`.
+  in `src/ext/collected.js`.
+* the `collect:styl` gulp task will take care of your **custom styles**, all you have to do is provide an `index.styl`
+  which wil be automatically imported in `src/ext/collected.styl`.
 * the `client.js` file should export a simple javascript object with each available operation returning a **promise**.
 
 Because all existing widgets are build in this way, you should have a look at them.
