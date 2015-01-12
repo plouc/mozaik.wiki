@@ -37,9 +37,9 @@ key             | description
 
 ### parameters
 
-key   | description
-------|--------------------------
-`job` | *jenkins job identifier*
+key   | required | description
+------|----------|---------------
+`job` | yes      | *jenkins job identifier*
 
 ### usage
 
@@ -60,9 +60,9 @@ key   | description
 
 ### parameters
 
-key   | description
-------|--------------------------
-`job` | *jenkins job identifier*
+key   | required | description
+------|----------|---------------
+`job` | yes      | *jenkins job identifier*
 
 ### usage
 
@@ -83,9 +83,9 @@ key   | description
 
 ### parameters
 
-key   | description
-------|--------------------------
-`job` | *jenkins job identifier*
+key   | required |description
+------|----------|---------------
+`job` | yes      | *jenkins job identifier*
 
 ### usage
 

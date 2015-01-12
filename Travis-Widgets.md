@@ -6,10 +6,10 @@
 
 ### parameters
 
-key          | description
--------------|--------------------------
-`owner`      | *repo owner*
-`repository` | *repo name*
+key          | required | description
+-------------|----------|---------------
+`owner`      | yes      | *repo owner*
+`repository` | yes      | *repo name*
 
 ### usage
 
@@ -31,10 +31,10 @@ key          | description
 
 ### parameters
 
-key          | description
--------------|--------------------------
-`owner`      | *repo owner*
-`repository` | *repo name*
+key          | required | description
+-------------|----------|---------------
+`owner`      | yes      | *repo owner*
+`repository` | yes      | *repo name*
 
 ### usage
 
@@ -56,10 +56,10 @@ key          | description
 
 ### parameters
 
-key          | description
--------------|--------------------------
-`owner`      | *repo owner*
-`repository` | *repo name*
+key          | required | description
+-------------|----------|---------------
+`owner`      | yes      | *repo owner*
+`repository` | yes      | *repo name*
 
 ### usage
 

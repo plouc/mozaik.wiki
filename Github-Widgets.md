@@ -6,9 +6,9 @@
 
 ### parameters
 
-key    | description
--------|--------------------------
-`user` | *github user identifier*
+key    | required | description
+-------|----------|--------------------------
+`user` | yes      | *github user identifier*
 
 ### usage
 
@@ -29,9 +29,9 @@ key    | description
 
 ### parameters
 
-key          | description
--------------|--------------------------
-`repository` | *github repository*
+key          | required | description
+-------------|----------|---------------
+`repository` | yes      | *github repository*
 
 ### usage
 
