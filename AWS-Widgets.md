@@ -25,7 +25,7 @@
 
 key          | required | description
 -------------|----------|------------------------------------------------------------------------
-`nameFilter` | no       | If set, will display only instances with name matching the given value.
+`nameFilter` | no       | *If set, will display only instances with name matching the given value.*
 
 ### usage
 
