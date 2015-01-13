@@ -25,7 +25,7 @@ key    | required | description
 
 > Show github contributors stats.
 
-![github repotory contributors stats](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/github.repository_contributors_stats.png)
+![github repository contributors stats](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/github.repository_contributors_stats.png)
 
 ### parameters
 
@@ -38,6 +38,30 @@ key          | required | description
 ```javascript
 {
   type: 'github.repository_contributors_stats', repository: 'plouc/mozaik',
+  columns: 1, rows: 1, x: 0, y: 0
+}
+```
+
+
+
+## Github Repository Branches
+
+> Show github branches with authors.
+
+![github repository branches](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/github.branches.png)
+
+### parameters
+
+key          | required | description
+-------------|----------|---------------
+`repository` | yes      | *github repository*
+`title`      | no       | *overrides default title if provided*
+
+### usage
+
+```javascript
+{
+  type: 'github.branches', repository: 'plouc/mozaik',
   columns: 1, rows: 1, x: 0, y: 0
 }
 ```
