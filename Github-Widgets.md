@@ -1,3 +1,30 @@
+## Github Client Configuration
+
+In order to use the Mozaïk github widgets, you should configure its **client**.
+It's not required that you provide a token for authentication, but then
+you'll only be able to see public repos and the rate limit will apply.
+
+### parameters
+
+key     | description
+--------|-------------------------
+`token` | *github authentication token*
+
+### usage
+
+```javascript
+{
+  //…
+  api: {
+    github: {
+        token: 'MY_GITHUB_TOKEN'
+    },
+  }
+}
+```
+
+
+
 ## Github User badge
 
 > Show github user badge.
