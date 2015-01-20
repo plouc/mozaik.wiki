@@ -9,6 +9,7 @@
     - [Jenkins Widgets](https://github.com/plouc/mozaik/wiki/Jenkins-Widgets)
     - [Sensu Widgets](https://github.com/plouc/mozaik/wiki/Sensu-Widgets)
     - [Travis Widgets](https://github.com/plouc/mozaik/wiki/Travis-Widgets)
+    - [Twitter Widgets](https://github.com/plouc/mozaik/wiki/Twitter-Widgets)
 - [Extend](https://github.com/plouc/mozaik/wiki/Extend)
     - [Theming](https://github.com/plouc/mozaik/wiki/Theming)
 - [Testing](https://github.com/plouc/mozaik/wiki/Testing)

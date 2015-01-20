@@ -6,6 +6,7 @@
 * [Sensu](https://github.com/plouc/mozaik/wiki/sensu-widgets)
 * [Time](https://github.com/plouc/mozaik/wiki/widgets#time)
 * [Travis](https://github.com/plouc/mozaik/wiki/travis-widgets)
+* [Twitter](https://github.com/plouc/mozaik/wiki/twitter-widgets)
 
 
 
