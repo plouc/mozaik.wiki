@@ -95,3 +95,25 @@ key   | required |description
   columns: 1, rows: 1, x: 0, y: 0
 }
 ```
+
+
+
+## Jenkins View
+
+> List view jobs
+
+### parameters
+
+key     | required | description
+--------|----------|---------------
+`view`  | yes      | *jenkins view identifier*
+`title` | no       | *widget title (view name used if none provided)*
+
+### usage
+
+```javascript
+{
+    type: 'jenkins.view', view: 'dev-env',
+    columns: 2, rows: 1, x: 0, y: 0
+}
+```
