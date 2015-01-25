@@ -68,7 +68,7 @@ key   | required | description
 
 ```javascript
 {
-  type: 'jenkins.job_build_histogram', job: 'my-job',
+  type: 'jenkins.job_builds_histogram', job: 'my-job',
   columns: 1, rows: 1, x: 0, y: 0
 }
 ```
