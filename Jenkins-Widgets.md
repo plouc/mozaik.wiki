@@ -100,6 +100,8 @@ key   | required |description
 
 ## Jenkins View
 
+![jenkins view](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/jenkins.view.png)
+
 > List view jobs
 
 ### parameters
