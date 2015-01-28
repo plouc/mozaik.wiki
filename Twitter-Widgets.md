@@ -39,7 +39,7 @@ key              | description
 
 key        | required | description
 -----------|----------|---------------
-`layout`   | yes      | *layout (legends placement), can be `top` `right` `bottom` `left`*
+`layout`   | no       | *layout (legends placement), can be `top` `right` `bottom` `left`, default is `right`*
 `hashtags` | yes      | *a list of hashtags with an associated color*
 
 ### usage
