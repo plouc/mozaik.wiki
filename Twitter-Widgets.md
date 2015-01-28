@@ -26,3 +26,35 @@ key              | description
   }
 }
 ```
+
+
+
+## Twitter hashtags pie
+
+![twitter hashtags pie](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/twitter.hashtags_pie.png)
+
+> Display a pie chart showing stats for a given list of hashtags
+
+### parameters
+
+key        | required | description
+-----------|----------|---------------
+`layout`   | yes      | *layout (legends placement) top|right|bottom|left*
+`hashtags` | yes      | *a list of hashtags with an associated color*
+
+### usage
+
+```javascript
+{
+    type:     'twitter.hashtags_pie',
+    layout:   'right',
+    hashtags: [
+        { color: '#6bc2c8', text: 'apple'      },
+        { color: '#5f8cc0', text: 'google'     },
+        { color: '#525487', text: 'twitter'    },
+        { color: '#376aa2', text: 'facebook'   },
+        { color: '#383b72', text: 'instagram'  }
+    ],
+    columns: 2, rows: 1, x: 0, y: 0
+}
+```
