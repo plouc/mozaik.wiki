@@ -92,3 +92,35 @@ key          | required | description
   columns: 1, rows: 1, x: 0, y: 0
 }
 ```
+
+
+
+## Github issue types treemap
+
+> Show github branches with authors.
+
+![github repository branches](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/github.issue_types_treemap.png)
+
+### parameters
+
+key          | required | description
+-------------|----------|---------------
+`repository` | yes      | *github repository*
+`labels`     | yes      | *a list of labels with an associated color*
+
+### usage
+
+```javascript
+{
+    type: 'github.issue_labels_treemap',
+    repository: 'plouc/mozaik',
+    labels: [
+        { color: '#6bc2c8', count: 13, name: 'blocker'     },
+        { color: '#5f8cc0', count: 3,  name: 'enhancement' },
+        { color: '#525487', count: 7,  name: 'bug'         },
+        { color: '#383b72', count: 16, name: 'help-wanted' }
+    ],
+    columns: 1, rows: 1,
+    x: 0, y: 0
+}
+```
