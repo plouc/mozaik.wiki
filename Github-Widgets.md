@@ -97,7 +97,7 @@ key          | required | description
 
 ## Github issue types treemap
 
-> Show github branches with authors.
+> Show a treemap of issue types.
 
 ![github repository branches](https://raw.githubusercontent.com/wiki/plouc/mozaik/assets/github.issue_types_treemap.png)
 
