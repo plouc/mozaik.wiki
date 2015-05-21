@@ -5,6 +5,7 @@
     - [Themes](https://github.com/plouc/mozaik/wiki/Themes)
 - [Widgets](https://github.com/plouc/mozaik/wiki/Widgets)
     - [AWS Widgets](https://github.com/plouc/mozaik-ext-aws/blob/master/README.md)
+    - [Bamboo Widgets](https://github.com/swissmanu/mozaik-ext-bamboo/blob/master/README.md)
     - [Github Widgets](https://github.com/plouc/mozaik-ext-github/blob/master/README.md)
     - [Jenkins Widgets](https://github.com/plouc/mozaik-ext-jenkins/blob/master/README.md)
     - [Sensu Widgets](https://github.com/plouc/mozaik-ext-sensu/blob/master/README.md)
