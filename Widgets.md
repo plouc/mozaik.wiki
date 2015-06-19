@@ -12,3 +12,4 @@
 * [Time](https://github.com/plouc/mozaik-ext-time/blob/master/README.md)
 * [Travis](https://github.com/plouc/mozaik-ext-travis/blob/master/README.md)
 * [Twitter](https://github.com/plouc/mozaik-ext-twitter/blob/master/README.md)
+* [Weather](https://github.com/plouc/mozaik-ext-weather/blob/master/README.md)
